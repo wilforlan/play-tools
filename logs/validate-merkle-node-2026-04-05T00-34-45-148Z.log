@@ -1,0 +1,11 @@
+# validate-merkle-node
+
+williamsisaac@Isaacs-MacBook-Pro play-tools % node validate-merkle-node.js --leaf \
+  --node-id '74147ef3b27b17cff4f0020e750320573a6696534329151c7a045ca87aa63d3a' \
+  --anchor '87b6637b010478e48a83a8d445041ae4df5d607df7932153cdfee5c601e8e39e' \
+  --index 0 \
+  --password '955b98444c49e30474e482edfee248b106cece9b280921fe'
+[operation log: .../logs/validate-merkle-node-2026-04-05T00-34-45-148Z.log]
+# 2026-04-05T00:34:45.154Z
+# Verify leaf node id equals digestLeaf(anchor:index:password) for RemotePlayWorld agent credentials.
+node id matches digestLeaf(anchor:index:password).
