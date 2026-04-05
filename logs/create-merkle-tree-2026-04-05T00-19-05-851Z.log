@@ -1,0 +1,25 @@
+# create-merkle-tree
+# 2026-04-05T00:19:05.852Z
+# Build anchored Merkle tree (1 leaves), write agent-play-debug.passw, print JSON shape on stdout; stderr shows tree debug.
+
+--- Merkle tree (node graph) ---
+b17506f160bb…85e41e2600
+└── d0892ab885f1…f7ed4f7ab3 (leaf)
+
+--- Flat merge ladder (same leaf order as passw file) ---
+Binary merge levels (leaf indices left-to-right):
+  leaves (1):
+    [0] d0892ab885f1…f7ed4f7ab3
+  computed root: d0892ab885f1…f7ed4f7ab3
+
+--- stdout (JSON tree shape, same as above) ---
+{
+  "id": "b17506f160bbd3f3a9e242a278a9d93349304cd3c0b896a8a8712485e41e2600",
+  "children": [
+    {
+      "id": "d0892ab885f1eef185c7bb74cb537c526639a47001db8c256088e0f7ed4f7ab3",
+      "children": []
+    }
+  ]
+}
+Wrote 1 entries to /Users/williamsisaac/Documents/play-tools/agent-play-debug.passw

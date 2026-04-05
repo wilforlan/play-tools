@@ -1,0 +1,66 @@
+# create-merkle-tree
+# 2026-04-05T00:30:05.552Z
+# Build anchored Merkle tree (4 leaves), write agent-play-debug.passw, print JSON shape on stdout; stderr shows tree debug.
+
+--- Merkle tree (node graph) ---
+87b6637b0104…c601e8e39e
+└── 7bac200b9ae7…a9d90a6aa3
+    ├── ebddf9fd8de5…88c0725a0b
+    │   ├── 74147ef3b27b…a87aa63d3a (leaf)
+    │   └── dc4f32485e5d…436d479de2 (leaf)
+    └── 758260b51ef3…54a37d6c2a
+        ├── 9eb29608b602…6c8e8fcef2 (leaf)
+        └── 6c712a8185b0…3bea5c8aa3 (leaf)
+
+--- Flat merge ladder (same leaf order as passw file) ---
+Binary merge levels (leaf indices left-to-right):
+  leaves (4):
+    [0] 74147ef3b27b…a87aa63d3a
+    [1] dc4f32485e5d…436d479de2
+    [2] 9eb29608b602…6c8e8fcef2
+    [3] 6c712a8185b0…3bea5c8aa3
+  depth 1 (2):
+    [0] ebddf9fd8de5…88c0725a0b
+    [1] 758260b51ef3…54a37d6c2a
+  depth 2 (1):
+    [0] 7bac200b9ae7…a9d90a6aa3
+  computed root: 7bac200b9ae7…a9d90a6aa3
+
+--- stdout (JSON tree shape, same as above) ---
+{
+  "id": "87b6637b010478e48a83a8d445041ae4df5d607df7932153cdfee5c601e8e39e",
+  "children": [
+    {
+      "id": "7bac200b9ae77f8e57c0c6ba7b1034b68b1aae0e69ce83e096e3b5a9d90a6aa3",
+      "children": [
+        {
+          "id": "ebddf9fd8de54e6e5f8fb9a320af6f2c4bd27a2c0977b2d3c61a0a88c0725a0b",
+          "children": [
+            {
+              "id": "74147ef3b27b17cff4f0020e750320573a6696534329151c7a045ca87aa63d3a",
+              "children": []
+            },
+            {
+              "id": "dc4f32485e5d659ff6111b581a2c0d0d6ddaccb78572d7b87349bc436d479de2",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "758260b51ef3ff28039512accd23234ac8477ba16270e3ae4b49a654a37d6c2a",
+          "children": [
+            {
+              "id": "9eb29608b602a49d89778c0043c61e11d1bc3fbd979446d271a1036c8e8fcef2",
+              "children": []
+            },
+            {
+              "id": "6c712a8185b0ba9ed3e5c96650c7d498cbe0df332d860d8b0ab1133bea5c8aa3",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+Wrote 4 entries to /Users/williamsisaac/Documents/play-tools/agent-play-debug.passw
